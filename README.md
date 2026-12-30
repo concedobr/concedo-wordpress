@@ -25,7 +25,7 @@ Plugins that read the WP Consent API, such as Site Kit by Google, follow the vis
 ## Install
 
 1. In WordPress, open **Plugins → Add New**, search for **Concedo** and install it ([plugin page](https://wordpress.org/plugins/concedo/)). You can also copy this repository to `wp-content/plugins/concedo`.
-2. Activate the plugin and paste your site's public key in **Settings → Concedo**.
+2. Activate the plugin, open **Settings → Concedo** and click **Connect to Concedo** to sign in or create a free account. If your site has no HTTPS or runs in a subfolder, paste the group key from the Concedo dashboard instead.
 3. Optional: install and activate the WP Consent API plugin.
 
 ## License

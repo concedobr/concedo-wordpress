@@ -28,6 +28,18 @@
 	document.addEventListener( 'concedo:consentimento', function ( evento ) {
 		espelhar( evento.detail && evento.detail.decisao );
 	} );
-	// A de quem voltou e o loader já anunciou antes de este arquivo carregar.
-	espelhar( window.concedo && window.concedo.consentimento() );
+	// Os cookies da WP Consent API têm prazo próprio. Ao renovar a política, o
+	// Concedo volta a perguntar sem anunciar uma decisão. Suspender apenas os
+	// "allow" antigos, sem criar cookies na primeira visita. Se a configuração
+	// ainda estiver em trânsito, o evento acima restaura a escolha validada.
+	var atual = window.concedo && typeof window.concedo.consentimento === 'function' && window.concedo.consentimento();
+	if ( atual ) {
+		espelhar( atual );
+	} else if ( typeof window.wp_has_consent === 'function' && typeof window.wp_set_consent === 'function' ) {
+		Object.keys( MAPA ).forEach( function ( categoria ) {
+			if ( window.wp_has_consent( categoria ) ) {
+				window.wp_set_consent( categoria, 'deny' );
+			}
+		} );
+	}
 } )();

@@ -8,9 +8,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Domain: concedo\n"
 
+#. Name of the plugin
+msgid "Concedo – LGPD Cookie Banner (Aviso de Cookies)"
+msgstr "Concedo – Aviso de cookies LGPD"
+
 #. Description of the plugin
-msgid "Cookie banner with prior blocking, Google Consent Mode v2 and consent records for the LGPD. Activate, paste the Concedo key and the banner goes live."
-msgstr "Banner de cookies com bloqueio prévio, Consent Mode v2 e registro de consentimento para a LGPD. Ative, cole a chave do Concedo e o banner sobe."
+msgid "Cookie banner with prior blocking, Google Consent Mode v2 and consent records for the LGPD. Activate, save the group key and verify the installation."
+msgstr "Banner de cookies com bloqueio prévio, Consent Mode v2 e registro de consentimento para a LGPD. Ative, salve a chave do grupo e verifique a instalação."
 
 msgid "This is not a Concedo key. It starts with pg_ and is in the Concedo dashboard, under \"Implementação\", in the \"Chave do grupo\" (group key) field."
 msgstr "A chave não tem o formato do Concedo. Ela começa com pg_ e está no painel do Concedo, em Implementação, no campo Chave do grupo."
@@ -22,11 +26,27 @@ msgid "In the Concedo dashboard, under \"Implementação\", in the \"Chave do gr
 msgstr "Está no painel do Concedo, em Implementação, no campo Chave do grupo."
 
 #. translators: %s: the Concedo key saved on this site.
-msgid "The banner is installed with the key %s. Colors, texts, categories and languages are changed in the Concedo dashboard, and the next visit to the site already sees the change."
-msgstr "O banner está instalado com a chave %s. Cores, textos, categorias e idiomas você muda no painel do Concedo, e a próxima visita ao site já vê a mudança."
+msgid "Group key saved: %s. Verify the installation in the Concedo dashboard."
+msgstr "Chave do grupo salva (%s). Verifique a instalação no painel do Concedo."
 
-msgid "Paste the Concedo key and save. The banner goes live on the next visit, with prior blocking and Consent Mode v2 on."
-msgstr "Cole a chave do Concedo e salve. O banner sobe na próxima visita, com bloqueio prévio e Consent Mode v2 ligados."
+msgid "Paste the group key from the Concedo dashboard. Save it and verify the installation."
+msgstr "Cole a chave do grupo que está no painel do Concedo. Salve e verifique a instalação."
+
+msgid "Connect to activate the matching group for this domain. Sign in to Concedo or create your account if asked. Remove any other installation first."
+msgstr "Conecte para ativar o grupo deste domínio. Se for pedido, entre no Concedo ou crie sua conta. Remova antes qualquer outra instalação."
+
+msgid "Connect to Concedo"
+msgstr "Conectar ao Concedo"
+
+#. translators: %s: site domain.
+msgid "Confirm the connection to %s by clicking Save Changes below."
+msgstr "Para confirmar a conexão de %s, clique em Salvar alterações abaixo."
+
+msgid "Enter the key manually"
+msgstr "Inserir a chave manualmente"
+
+msgid "The connection could not be confirmed. Start again in this tab or enter the group key manually."
+msgstr "Não foi possível confirmar a conexão. Recomece nesta aba ou insira a chave do grupo manualmente."
 
 msgid "No Concedo account yet?"
 msgstr "Ainda não tem conta no Concedo?"
@@ -34,18 +54,28 @@ msgstr "Ainda não tem conta no Concedo?"
 msgid "Create free account"
 msgstr "Criar conta grátis"
 
-msgid "After saving, clear the cache of the site, of the cache plugin and of the CDN, and check the installation in the Concedo dashboard."
-msgstr "Depois de salvar, limpe o cache do site, do plugin de cache e da CDN, e confira a instalação no painel do Concedo."
+msgid "On saving, the plugin clears the page cache of LiteSpeed Cache, WP Rocket, WP Fastest Cache, WP Super Cache, W3 Total Cache, WP-Optimize, Speed Optimizer and Breeze. If you use another cache or a CDN, clear it yourself."
+msgstr "Ao salvar, o plugin limpa o cache de página do LiteSpeed Cache, WP Rocket, WP Fastest Cache, WP Super Cache, W3 Total Cache, WP-Optimize, Speed Optimizer e Breeze. Se você usa outro cache ou uma CDN, limpe por lá também."
+
+msgid "The banner opens only on pages that use something the visitor has to choose about, such as Google Analytics, the Meta Pixel or a YouTube video. On a site without trackers it does not appear, and that is expected."
+msgstr "O banner só abre na página que usa algo que depende da escolha do visitante, como Google Analytics, Pixel da Meta ou vídeo do YouTube. Em site sem rastreador ele não aparece, e isso é o esperado."
+
+#. translators: %s: address of the site the content comes from, such as www.youtube.com.
+msgid "Open this content on %s"
+msgstr "Abrir este conteúdo em %s"
 
 #. translators: %s: URL of the Settings › Concedo page.
-msgid "Concedo: paste the key in <a href=\"%s\">Settings › Concedo</a> for the banner to go live."
-msgstr "Concedo: cole a chave em <a href=\"%s\">Configurações › Concedo</a> para o banner subir."
+msgid "Concedo: connect your site in <a href=\"%s\">Settings › Concedo</a> and verify the installation."
+msgstr "Concedo: conecte o site em <a href=\"%s\">Configurações › Concedo</a> e verifique a instalação."
+
+msgid "Verify installation in Concedo"
+msgstr "Verificar instalação no Concedo"
 
 msgid "Settings"
 msgstr "Configurações"
 
-msgid "180 days by default, set in the Concedo dashboard"
-msgstr "180 dias por padrão, definido no painel do Concedo"
+msgid "Set in the Concedo dashboard: 180 days by default, up to 30 on the free plan"
+msgstr "Definida no painel do Concedo: 180 dias por padrão e até 30 no plano grátis"
 
 msgid "Stores the choice the visitor made on the cookie banner."
 msgstr "Guarda a escolha que o visitante fez no banner de cookies."
